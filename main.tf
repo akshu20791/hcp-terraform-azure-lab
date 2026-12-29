@@ -25,7 +25,7 @@ data "azurerm_resource_group" "existing" {
 }
 
 resource "azurerm_storage_account" "lab" {
-  name                     = "test23082304234"
+  name                     = var.storage_account_name
   resource_group_name      = data.azurerm_resource_group.existing.name
   location                 = "East US"
   account_tier             = "Standard"
